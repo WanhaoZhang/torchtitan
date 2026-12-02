@@ -1,0 +1,6 @@
+debug-confirm-perf base [94.41, 89.04, 88.856] median 89.04
+debug-confirm-perf patch [99.037, 96.765, 87.616] median 96.765
+paired percent changes [4.9, 8.68, -1.4]
+debug-paired base [91.327, 90.635, 89.776, 89.644, 89.178, 87.437, 88.976] median 89.644
+debug-paired patch [100.203, 92.898, 94.499, 88.754, 86.804, 90.366, 89.758] median 90.366
+paired percent changes [9.72, 2.5, 5.26, -0.99, -2.66, 3.35, 0.88]

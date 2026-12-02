@@ -1,0 +1,3027 @@
+{
+  "parameters": [
+    {
+      "name": "layers.0.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.0.feed_forward.w13.weight",
+      "shape": [
+        2,
+        512,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.0.feed_forward.w2.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.1.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.1.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.2.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.2.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.attention.wq_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.attention.wq_b.weight",
+      "shape": [
+        768,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.attention.wkv_a.weight",
+      "shape": [
+        576,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        512,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.attention.inner_attention.wkv_b.weight",
+      "shape": [
+        1024,
+        512
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.attention.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.attention.wo.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.3.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.3.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.4.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.4.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.5.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.5.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.6.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.6.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.attention.wq_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.attention.wq_b.weight",
+      "shape": [
+        768,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.attention.wkv_a.weight",
+      "shape": [
+        576,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        512,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.attention.inner_attention.wkv_b.weight",
+      "shape": [
+        1024,
+        512
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.attention.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.attention.wo.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.7.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.7.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.8.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.8.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.9.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.9.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.10.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.10.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.attention.wq_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.attention.wq_b.weight",
+      "shape": [
+        768,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.attention.wkv_a.weight",
+      "shape": [
+        576,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        512,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.attention.inner_attention.wkv_b.weight",
+      "shape": [
+        1024,
+        512
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.attention.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.attention.wo.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.11.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.11.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.12.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.12.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.13.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.13.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.q_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.k_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.v_proj.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.forget_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.forget_b.weight",
+      "shape": [
+        512,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.output_gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.attention.output_proj.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.14.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.14.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.attention.wq_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.attention.wq_b.weight",
+      "shape": [
+        768,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.attention.wkv_a.weight",
+      "shape": [
+        576,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        512,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.attention.inner_attention.wkv_b.weight",
+      "shape": [
+        1024,
+        512
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.attention.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.attention.wo.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.15.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.15.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.attention.wq_a.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.attention.wq_b.weight",
+      "shape": [
+        768,
+        128
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.attention.wkv_a.weight",
+      "shape": [
+        576,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        512,
+        64
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.attention.inner_attention.wkv_b.weight",
+      "shape": [
+        1024,
+        512
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128,
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.attention.gate.weight",
+      "shape": [
+        512,
+        256
+      ],
+      "kind": "BlockShard",
+      "block_sizes": [
+        128
+      ],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.attention.wo.weight",
+      "shape": [
+        256,
+        512
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.feed_forward.routed_experts.w13.weight",
+      "shape": [
+        8,
+        2,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.feed_forward.routed_experts.w2.weight",
+      "shape": [
+        8,
+        128,
+        128
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.feed_forward.router.gate.weight",
+      "shape": [
+        8,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.feed_forward.shared_experts.w13.weight",
+      "shape": [
+        2,
+        256,
+        256
+      ],
+      "kind": "Shard",
+      "block_sizes": [],
+      "compute_dim": 0,
+      "storage_dim": 1
+    },
+    {
+      "name": "layers.16.feed_forward.shared_experts.w2.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.feed_forward.routed_down.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    },
+    {
+      "name": "layers.16.feed_forward.routed_up.weight",
+      "shape": [
+        256,
+        128
+      ],
+      "kind": "Owned",
+      "block_sizes": [],
+      "compute_dim": null,
+      "storage_dim": 0
+    }
+  ],
+  "buckets": [
+    {
+      "name": "layers.0-1-2",
+      "patterns": [
+        "layers.0.attention.q_proj.weight",
+        "layers.0.attention.k_proj.weight",
+        "layers.0.attention.v_proj.weight",
+        "layers.0.attention.forget_a.weight",
+        "layers.0.attention.forget_b.weight",
+        "layers.0.attention.output_gate.weight",
+        "layers.0.attention.output_proj.weight",
+        "layers.0.feed_forward.w13.weight",
+        "layers.0.feed_forward.w2.weight",
+        "layers.1.attention.q_proj.weight",
+        "layers.1.attention.k_proj.weight",
+        "layers.1.attention.v_proj.weight",
+        "layers.1.attention.forget_a.weight",
+        "layers.1.attention.forget_b.weight",
+        "layers.1.attention.output_gate.weight",
+        "layers.1.attention.output_proj.weight",
+        "layers.1.feed_forward.routed_experts.w13.weight",
+        "layers.1.feed_forward.routed_experts.w2.weight",
+        "layers.1.feed_forward.router.gate.weight",
+        "layers.1.feed_forward.shared_experts.w13.weight",
+        "layers.1.feed_forward.shared_experts.w2.weight",
+        "layers.1.feed_forward.routed_down.weight",
+        "layers.1.feed_forward.routed_up.weight",
+        "layers.2.attention.q_proj.weight",
+        "layers.2.attention.k_proj.weight",
+        "layers.2.attention.v_proj.weight",
+        "layers.2.attention.forget_a.weight",
+        "layers.2.attention.forget_b.weight",
+        "layers.2.attention.output_gate.weight",
+        "layers.2.attention.output_proj.weight",
+        "layers.2.feed_forward.routed_experts.w13.weight",
+        "layers.2.feed_forward.routed_experts.w2.weight",
+        "layers.2.feed_forward.router.gate.weight",
+        "layers.2.feed_forward.shared_experts.w13.weight",
+        "layers.2.feed_forward.shared_experts.w2.weight",
+        "layers.2.feed_forward.routed_down.weight",
+        "layers.2.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.3-4",
+      "patterns": [
+        "layers.3.attention.wq_a.weight",
+        "layers.3.attention.wq_b.weight",
+        "layers.3.attention.wkv_a.weight",
+        "layers.3.attention.inner_attention.wkv_b.weight",
+        "layers.3.attention.gate.weight",
+        "layers.3.attention.wo.weight",
+        "layers.3.feed_forward.routed_experts.w13.weight",
+        "layers.3.feed_forward.routed_experts.w2.weight",
+        "layers.3.feed_forward.router.gate.weight",
+        "layers.3.feed_forward.shared_experts.w13.weight",
+        "layers.3.feed_forward.shared_experts.w2.weight",
+        "layers.3.feed_forward.routed_down.weight",
+        "layers.3.feed_forward.routed_up.weight",
+        "layers.4.attention.q_proj.weight",
+        "layers.4.attention.k_proj.weight",
+        "layers.4.attention.v_proj.weight",
+        "layers.4.attention.forget_a.weight",
+        "layers.4.attention.forget_b.weight",
+        "layers.4.attention.output_gate.weight",
+        "layers.4.attention.output_proj.weight",
+        "layers.4.feed_forward.routed_experts.w13.weight",
+        "layers.4.feed_forward.routed_experts.w2.weight",
+        "layers.4.feed_forward.router.gate.weight",
+        "layers.4.feed_forward.shared_experts.w13.weight",
+        "layers.4.feed_forward.shared_experts.w2.weight",
+        "layers.4.feed_forward.routed_down.weight",
+        "layers.4.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.5-6",
+      "patterns": [
+        "layers.5.attention.q_proj.weight",
+        "layers.5.attention.k_proj.weight",
+        "layers.5.attention.v_proj.weight",
+        "layers.5.attention.forget_a.weight",
+        "layers.5.attention.forget_b.weight",
+        "layers.5.attention.output_gate.weight",
+        "layers.5.attention.output_proj.weight",
+        "layers.5.feed_forward.routed_experts.w13.weight",
+        "layers.5.feed_forward.routed_experts.w2.weight",
+        "layers.5.feed_forward.router.gate.weight",
+        "layers.5.feed_forward.shared_experts.w13.weight",
+        "layers.5.feed_forward.shared_experts.w2.weight",
+        "layers.5.feed_forward.routed_down.weight",
+        "layers.5.feed_forward.routed_up.weight",
+        "layers.6.attention.q_proj.weight",
+        "layers.6.attention.k_proj.weight",
+        "layers.6.attention.v_proj.weight",
+        "layers.6.attention.forget_a.weight",
+        "layers.6.attention.forget_b.weight",
+        "layers.6.attention.output_gate.weight",
+        "layers.6.attention.output_proj.weight",
+        "layers.6.feed_forward.routed_experts.w13.weight",
+        "layers.6.feed_forward.routed_experts.w2.weight",
+        "layers.6.feed_forward.router.gate.weight",
+        "layers.6.feed_forward.shared_experts.w13.weight",
+        "layers.6.feed_forward.shared_experts.w2.weight",
+        "layers.6.feed_forward.routed_down.weight",
+        "layers.6.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.7-8",
+      "patterns": [
+        "layers.7.attention.wq_a.weight",
+        "layers.7.attention.wq_b.weight",
+        "layers.7.attention.wkv_a.weight",
+        "layers.7.attention.inner_attention.wkv_b.weight",
+        "layers.7.attention.gate.weight",
+        "layers.7.attention.wo.weight",
+        "layers.7.feed_forward.routed_experts.w13.weight",
+        "layers.7.feed_forward.routed_experts.w2.weight",
+        "layers.7.feed_forward.router.gate.weight",
+        "layers.7.feed_forward.shared_experts.w13.weight",
+        "layers.7.feed_forward.shared_experts.w2.weight",
+        "layers.7.feed_forward.routed_down.weight",
+        "layers.7.feed_forward.routed_up.weight",
+        "layers.8.attention.q_proj.weight",
+        "layers.8.attention.k_proj.weight",
+        "layers.8.attention.v_proj.weight",
+        "layers.8.attention.forget_a.weight",
+        "layers.8.attention.forget_b.weight",
+        "layers.8.attention.output_gate.weight",
+        "layers.8.attention.output_proj.weight",
+        "layers.8.feed_forward.routed_experts.w13.weight",
+        "layers.8.feed_forward.routed_experts.w2.weight",
+        "layers.8.feed_forward.router.gate.weight",
+        "layers.8.feed_forward.shared_experts.w13.weight",
+        "layers.8.feed_forward.shared_experts.w2.weight",
+        "layers.8.feed_forward.routed_down.weight",
+        "layers.8.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.9-10",
+      "patterns": [
+        "layers.9.attention.q_proj.weight",
+        "layers.9.attention.k_proj.weight",
+        "layers.9.attention.v_proj.weight",
+        "layers.9.attention.forget_a.weight",
+        "layers.9.attention.forget_b.weight",
+        "layers.9.attention.output_gate.weight",
+        "layers.9.attention.output_proj.weight",
+        "layers.9.feed_forward.routed_experts.w13.weight",
+        "layers.9.feed_forward.routed_experts.w2.weight",
+        "layers.9.feed_forward.router.gate.weight",
+        "layers.9.feed_forward.shared_experts.w13.weight",
+        "layers.9.feed_forward.shared_experts.w2.weight",
+        "layers.9.feed_forward.routed_down.weight",
+        "layers.9.feed_forward.routed_up.weight",
+        "layers.10.attention.q_proj.weight",
+        "layers.10.attention.k_proj.weight",
+        "layers.10.attention.v_proj.weight",
+        "layers.10.attention.forget_a.weight",
+        "layers.10.attention.forget_b.weight",
+        "layers.10.attention.output_gate.weight",
+        "layers.10.attention.output_proj.weight",
+        "layers.10.feed_forward.routed_experts.w13.weight",
+        "layers.10.feed_forward.routed_experts.w2.weight",
+        "layers.10.feed_forward.router.gate.weight",
+        "layers.10.feed_forward.shared_experts.w13.weight",
+        "layers.10.feed_forward.shared_experts.w2.weight",
+        "layers.10.feed_forward.routed_down.weight",
+        "layers.10.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.11-12",
+      "patterns": [
+        "layers.11.attention.wq_a.weight",
+        "layers.11.attention.wq_b.weight",
+        "layers.11.attention.wkv_a.weight",
+        "layers.11.attention.inner_attention.wkv_b.weight",
+        "layers.11.attention.gate.weight",
+        "layers.11.attention.wo.weight",
+        "layers.11.feed_forward.routed_experts.w13.weight",
+        "layers.11.feed_forward.routed_experts.w2.weight",
+        "layers.11.feed_forward.router.gate.weight",
+        "layers.11.feed_forward.shared_experts.w13.weight",
+        "layers.11.feed_forward.shared_experts.w2.weight",
+        "layers.11.feed_forward.routed_down.weight",
+        "layers.11.feed_forward.routed_up.weight",
+        "layers.12.attention.q_proj.weight",
+        "layers.12.attention.k_proj.weight",
+        "layers.12.attention.v_proj.weight",
+        "layers.12.attention.forget_a.weight",
+        "layers.12.attention.forget_b.weight",
+        "layers.12.attention.output_gate.weight",
+        "layers.12.attention.output_proj.weight",
+        "layers.12.feed_forward.routed_experts.w13.weight",
+        "layers.12.feed_forward.routed_experts.w2.weight",
+        "layers.12.feed_forward.router.gate.weight",
+        "layers.12.feed_forward.shared_experts.w13.weight",
+        "layers.12.feed_forward.shared_experts.w2.weight",
+        "layers.12.feed_forward.routed_down.weight",
+        "layers.12.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.13-14",
+      "patterns": [
+        "layers.13.attention.q_proj.weight",
+        "layers.13.attention.k_proj.weight",
+        "layers.13.attention.v_proj.weight",
+        "layers.13.attention.forget_a.weight",
+        "layers.13.attention.forget_b.weight",
+        "layers.13.attention.output_gate.weight",
+        "layers.13.attention.output_proj.weight",
+        "layers.13.feed_forward.routed_experts.w13.weight",
+        "layers.13.feed_forward.routed_experts.w2.weight",
+        "layers.13.feed_forward.router.gate.weight",
+        "layers.13.feed_forward.shared_experts.w13.weight",
+        "layers.13.feed_forward.shared_experts.w2.weight",
+        "layers.13.feed_forward.routed_down.weight",
+        "layers.13.feed_forward.routed_up.weight",
+        "layers.14.attention.q_proj.weight",
+        "layers.14.attention.k_proj.weight",
+        "layers.14.attention.v_proj.weight",
+        "layers.14.attention.forget_a.weight",
+        "layers.14.attention.forget_b.weight",
+        "layers.14.attention.output_gate.weight",
+        "layers.14.attention.output_proj.weight",
+        "layers.14.feed_forward.routed_experts.w13.weight",
+        "layers.14.feed_forward.routed_experts.w2.weight",
+        "layers.14.feed_forward.router.gate.weight",
+        "layers.14.feed_forward.shared_experts.w13.weight",
+        "layers.14.feed_forward.shared_experts.w2.weight",
+        "layers.14.feed_forward.routed_down.weight",
+        "layers.14.feed_forward.routed_up.weight"
+      ]
+    },
+    {
+      "name": "layers.15-16",
+      "patterns": [
+        "layers.15.attention.wq_a.weight",
+        "layers.15.attention.wq_b.weight",
+        "layers.15.attention.wkv_a.weight",
+        "layers.15.attention.inner_attention.wkv_b.weight",
+        "layers.15.attention.gate.weight",
+        "layers.15.attention.wo.weight",
+        "layers.15.feed_forward.routed_experts.w13.weight",
+        "layers.15.feed_forward.routed_experts.w2.weight",
+        "layers.15.feed_forward.router.gate.weight",
+        "layers.15.feed_forward.shared_experts.w13.weight",
+        "layers.15.feed_forward.shared_experts.w2.weight",
+        "layers.15.feed_forward.routed_down.weight",
+        "layers.15.feed_forward.routed_up.weight",
+        "layers.16.attention.wq_a.weight",
+        "layers.16.attention.wq_b.weight",
+        "layers.16.attention.wkv_a.weight",
+        "layers.16.attention.inner_attention.wkv_b.weight",
+        "layers.16.attention.gate.weight",
+        "layers.16.attention.wo.weight",
+        "layers.16.feed_forward.routed_experts.w13.weight",
+        "layers.16.feed_forward.routed_experts.w2.weight",
+        "layers.16.feed_forward.router.gate.weight",
+        "layers.16.feed_forward.shared_experts.w13.weight",
+        "layers.16.feed_forward.shared_experts.w2.weight",
+        "layers.16.feed_forward.routed_down.weight",
+        "layers.16.feed_forward.routed_up.weight"
+      ]
+    }
+  ],
+  "config": {
+    "lr": 0.0008,
+    "weight_decay": 0.1,
+    "adjust_lr_fn": "match_rms_adamw"
+  }
+}
